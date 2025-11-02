@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCV Project Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>MCV Project Leaderboard</h1>
+    
+    <div class="controls">
+        <label for="collection-selector">Select a Collection:</label>
+        <select id="collection-selector"></select>
+    </div>
+    
+    <section id="eth-leaderboard">
+        <h2>ETH/WETH Leaderboard</h2>
+        <table id="eth-table">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Wallet</th>
+                    <th>Total Volume</th>
+                </tr>
+            </thead>
+            <tbody id="eth-leaderboard-body">
+            </tbody>
+        </table>
+    </section>
+    
+    <section id="ape-leaderboard">
+        <h2>APE Leaderboard</h2>
+        <table id="ape-table">
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Wallet</th>
+                    <th>Total Volume</th>
+                </tr>
+            </thead>
+            <tbody id="ape-leaderboard-body">
+            </tbody>
+        </table>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>

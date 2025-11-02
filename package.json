@@ -1,0 +1,22 @@
+{
+  "name": "nft-leaderboard",
+  "version": "1.0.0",
+  "description": "NFT Leaderboard application",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@vercel/kv": "^1.0.0",
+    "alchemy-sdk": "^3.0.0",
+    "ethers": "^6.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "keywords": [
+    "nft",
+    "leaderboard",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "ISC"
+}

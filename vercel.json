@@ -1,0 +1,20 @@
+{
+  "crons": [
+    {
+      "path": "/api/update?collectionAddress=0x3e22ba4e9f3bbc02c8346b5287e6f9f4299087e1&network=ape",
+      "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/update?collectionAddress=0xdd467a6c8ae2b39825a452e06b4fa82f73d4253d&network=eth",
+      "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/update?collectionAddress=0xf148438326e50ec1c703cb8fc946a6b5a7884e98&network=eth",
+      "schedule": "*/15 * * * *"
+    },
+    {
+      "path": "/api/update?collectionAddress=0xe5903df9d94cbacc0b9696137316c74a2f1d8909&network=eth",
+      "schedule": "*/15 * * * *"
+    }
+  ]
+}
